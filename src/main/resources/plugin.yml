@@ -1,0 +1,20 @@
+name: Shops
+main: com.SmokeyMC.Main
+version: "{$project.version}"
+api-version: 1.21
+description: A shop plugin for Candor
+
+
+commands:
+
+
+
+permissions:
+  shops.admin.bypass:
+    default: op
+    children:
+      - shops.create
+
+
+  shops.create:
+    default: true

@@ -1,17 +1,29 @@
 package com.SmokeyMC;
 
+import org.bukkit.plugin.java.JavaPlugin;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
-    public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+public class Main extends JavaPlugin {
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+    public void onEnable(){
+        System.out.println("CandorShops has been enabled!");
+    }
+    public void onDisable(){
+        System.out.println("CandorShops has been disabled!");
+    }
+
+
+    public void onReload(){
+        System.out.println("CandorShops has been reloaded!");
+        reloadConfig();
+    }
+
+
+    public void debug(String message){
+        if(getConfig().getBoolean("debug")){
+            System.out.println("[DEBUG] " + message);
         }
     }
+
 }

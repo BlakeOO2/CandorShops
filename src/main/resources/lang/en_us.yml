@@ -1,0 +1,37 @@
+
+
+# General
+prefix: "&6[Trading]&r "
+no-permission: "{prefix}&cYou do not have permission to do that."
+only-players: "{prefix}&cOnly players can use this command."
+invalid-args: "{prefix}&eUsage: {usage}"
+not-a-number: "{prefix}&c'{value}' is not a valid number."
+
+# Shop creation & management
+shop:
+  created: "{prefix}&aShop created successfully at your chest!"
+  already-exists: "{prefix}&cYou already own a shop at this chest."
+  not-owner: "{prefix}&cYou do not own this shop."
+  deleted: "{prefix}&aShop deleted successfully."
+  not-found: "{prefix}&cNo shop found at that location."
+  chest-required: "{prefix}&cYou must be looking at a chest to create a shop."
+  gui-title: "&e{owner}'s Shop"
+  manage-gui-title: "&bManage Your Shop"
+
+# Items
+item:
+  added: "{prefix}&aAdded {item} for {price} coins."
+  removed: "{prefix}&cRemoved {item} from your shop."
+  price-set: "{prefix}&aSet price of {item} to {price} coins."
+
+# Currency
+currency:
+  balance: "{prefix}&eYour balance: &a{amount} coins."
+  given: "{prefix}&aGave {amount} coins to {player}."
+  taken: "{prefix}&cTook {amount} coins from {player}."
+  set: "{prefix}&eSet {player}'s balance to {amount} coins."
+
+# Errors
+error:
+  insufficient-funds: "{prefix}&cYou don't have enough coins."
+  item-not-in-stock: "{prefix}&cThat item is not in stock."
